@@ -1,0 +1,803 @@
+
+===== FRAME: onBoarding (1:32) 375x812 =====
+FRAME "onBoarding" @0,0 375x812 | fill:#FFFFFF
+  ELLIPSE "Ellipse 1" @333,232 60x60 | grad:GRADIENT_LINEAR:#2555FF@0,#2555FF@0.25@1 | blur(100)
+  ELLIPSE "Ellipse 3" @76,424 58x58 | grad:GRADIENT_LINEAR:#46BDF0@0,#46B3F0@0.15@1 | blur(100)
+  ELLIPSE "Ellipse 11" @240,767 58x58 | grad:GRADIENT_LINEAR:#F0B646@0,#F0CB46@0.15@1 | blur(100)
+  ELLIPSE "Ellipse 2" @-15,126 70x70 | grad:GRADIENT_LINEAR:#46F080@0,#46F08A@0.15@1 | blur(100)
+  ELLIPSE "Ellipse 4" @263,0 70x70 | grad:GRADIENT_LINEAR:#EDF046@0,#F0E946@0.15@1 | blur(100)
+  ELLIPSE "Ellipse 17" @34,734 310x7 | fill:#5F33E1 | blur(30)
+  VECTOR "Rectangle 1" @22,687 331x52 | fill:#5F33E1 | r:14
+  TEXT "Task Management & To-Do List" @64,513 247x60 | text:"Task Management &\nTo-Do List" font:Lexend Deca/600 24px ls:0 lh:30.0 | fill:#24252C
+  TEXT "Let’s Start" @138,701 98x24 | text:"Let’s Start" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "This productive tool is designed to help you better manage your task project-wise conveniently!" @54,593 266x54 | text:"This productive tool is designed to help\nyou better manage your task \nproject-wise conveniently!" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#6E6A7C
+  RECTANGLE "female sitting on the floor with cup in hand and laptop on leg" @131,147 159x184 | img:1b7a57668ed43466a8609149bb2a70367dccb4dc
+  RECTANGLE "vase with tulips, glasses and pencil" @79,279 36x52 | img:f7c76d4db087ef37584cca903654f69ea39500de
+  RECTANGLE "Blue stopwatch with pink arrow" @104,69 40x50 | img:fc44543be3662803c6725afece2c8abb156b233e
+  RECTANGLE "multicolored smartphone notifications" @245,225 62x42 | img:f8367caf2d72acfb2085f7aadfbbb84412aa2e3f
+  RECTANGLE "pie chart" @84,180 26x26 | img:6439c7f60ed9aafe464917d44a760d2142a9dc4e
+  RECTANGLE "close up of pink coffee cup" @67,310 18x22 | img:4e6d5ee639eb8dc6831f1496b2425ec1a5323ee7
+  RECTANGLE "Blue desk calendar" @276,136 36x33 | img:0d2e21e83786f9cd6d049ea0bb351e8ba5337eca
+  ELLIPSE "Ellipse 5" @250,383 8x8 | fill:#EAED2A
+  ELLIPSE "Ellipse 9" @138,391 8x8 | fill:#FFD7E4
+  ELLIPSE "Ellipse 7" @252,73 8x8 | fill:#92DEFF
+  ELLIPSE "Ellipse 8" @202,92 4x4 | fill:#BE9FFF
+  ELLIPSE "Ellipse 6" @281,362 4x4 | fill:#7FFCAA
+  ELLIPSE "Ellipse 10" @176,405 4x4 | fill:#A4E7F9
+  INSTANCE "Iconly/Bold/Arrow - Left" @307,701 24x24
+    INSTANCE "Iconly/Bold/Arrow - Left" @307,701 24x24
+      GROUP "Arrow - Left" @310,707 18x12
+        BOOLEAN_OPERATION "Arrow - Left" @310,707 18x12 | fill:#FFFFFF
+          VECTOR "Path" @318,707 10x12 | fill:#130F26
+          VECTOR "Path" @310,711 6x3 | fill:#130F26
+
+===== FRAME: Log In (1:477) 375x812 =====
+FRAME "Log In" @0,0 375x812 | fill:#FFFFFF
+  ELLIPSE "Ellipse 1" @333,232 60x60 | grad:GRADIENT_LINEAR:#2555FF@0,#2555FF@0.25@1 | blur(100)
+  ELLIPSE "Ellipse 2" @-15,126 70x70 | grad:GRADIENT_LINEAR:#46F080@0,#46F08A@0.15@1 | blur(100)
+  ELLIPSE "Ellipse 4" @263,0 70x70 | grad:GRADIENT_LINEAR:#EDF046@0,#F0E946@0.15@1 | blur(100)
+  ELLIPSE "Ellipse 5" @107,19 8x8 | fill:#EAED2A
+  ELLIPSE "Ellipse 9" @-5,27 8x8 | fill:#FFD7E4
+  ELLIPSE "Ellipse 7" @298,17 8x8 | fill:#92DEFF
+  ELLIPSE "Ellipse 8" @202,92 4x4 | fill:#BE9FFF
+  ELLIPSE "Ellipse 6" @281,362 4x4 | fill:#7FFCAA
+  INSTANCE "Iconly/Bold/Arrow - Left" @297,649 24x24
+    INSTANCE "Iconly/Bold/Arrow - Left" @297,649 24x24
+      GROUP "Arrow - Left" @300,655 18x12
+        BOOLEAN_OPERATION "Arrow - Left" @300,655 18x12 | fill:#FFFFFF
+          VECTOR "Path" @308,655 10x12 | fill:#130F26
+          VECTOR "Path" @300,659 6x3 | fill:#130F26
+  TEXT "Welcome Back" @75,60 278x32 | text:"Welcome Back " font:Lexend Deca/600 32px ls:0 lh:40.0 | fill:#130F26
+  TEXT "It’s time to be productive" @88,99 213x32 | text:"It’s time to be productive " font:Lexend Deca/600 16px ls:0 lh:20.0 | fill:#130F26
+  ELLIPSE "Ellipse 11" @8,0 58x58 | grad:GRADIENT_LINEAR:#F0B646@0,#F0CB46@0.15@1 | blur(100)
+  ELLIPSE "Ellipse 3" @291,64 58x58 | grad:GRADIENT_LINEAR:#46BDF0@0,#46B3F0@0.15@1 | blur(100)
+  RECTANGLE "Rectangle 1078" @3,168 372x659 | fill:#FFFFFF | r:[50,50,0,0]
+  TEXT "Email Address" @90,404 114x20 | text:"Email Address" font:Lexend Deca/600 16px ls:0 lh:20.0 | fill:#A39ABF
+  TEXT "Password" @89,508 77x20 | text:"Password" font:Lexend Deca/600 16px ls:0 lh:20.0 | fill:#A39ABF
+  TEXT "Enter Your Credentials to continue" @88,238 235x32 | text:"Enter Your Credentials to continue" font:Lexend Deca/600 13px ls:0 lh:16.3 | fill:#130F26
+  TEXT "Log In" @88,208 86x32 | text:"Log In" font:Lexend Deca/600 24px ls:0 lh:30.0 | fill:#130F26
+  FRAME "stash:signin" @43,217 24x24
+    VECTOR "Vector" @46,225 11x8 | fill:#5F33E1
+    VECTOR "Vector" @49,220 14x18 | fill:#5F33E1
+  ELLIPSE "Ellipse 30" @35,209 41x40 | fill:#5F33E1
+  LINE "Line 1" @35,286 303x0 | stroke:#000000 w1 CENTER
+  TEXT "Email" @40,356 46x20 | text:"Email" font:Lexend Deca/600 16px ls:0 lh:20.0 | fill:#000000
+  TEXT "Password" @39,460 77x20 | text:"Password" font:Lexend Deca/600 16px ls:0 lh:20.0 | fill:#000000
+  RECTANGLE "Rectangle 1079" @40,392 263x40 | fill:#AB94FF | stroke:#AB94FF w2 INSIDE | r:10
+  RECTANGLE "Rectangle 1080" @37,496 263x40 | fill:#AB94FF | stroke:#AB94FF w2 INSIDE | r:10
+  FRAME "material-symbols:person" @53,400 24x24
+    VECTOR "Vector" @57,404 16x16 | fill:#000000
+  FRAME "mdi:password-outline" @52,504 24x24
+    VECTOR "Vector" @56,505 16x21 | fill:#000000
+  VECTOR "Rectangle 1" @21,628 331x52 | fill:#5F33E1 | r:14
+  ELLIPSE "Ellipse 17" @19,674 310x7 | fill:#5F33E1 | blur(30)
+  TEXT "Let’s Start" @123,641 98x24 | text:"Let’s Start" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  INSTANCE "Iconly/Bold/Arrow - Left" @288,643 24x24
+    INSTANCE "Iconly/Bold/Arrow - Left" @288,643 24x24
+      GROUP "Arrow - Left" @291,649 18x12
+        BOOLEAN_OPERATION "Arrow - Left" @291,649 18x12 | fill:#FFFFFF
+          VECTOR "Path" @299,649 10x12 | fill:#130F26
+          VECTOR "Path" @291,653 6x3 | fill:#130F26
+
+===== FRAME: signup (1:659) 375x812 =====
+FRAME "signup" @0,0 375x812 | fill:#FFFFFF
+  ELLIPSE "Ellipse 1" @333,232 60x60 | grad:GRADIENT_LINEAR:#2555FF@0,#2555FF@0.25@1 | blur(100)
+  ELLIPSE "Ellipse 2" @-15,126 70x70 | grad:GRADIENT_LINEAR:#46F080@0,#46F08A@0.15@1 | blur(100)
+  ELLIPSE "Ellipse 4" @263,0 70x70 | grad:GRADIENT_LINEAR:#EDF046@0,#F0E946@0.15@1 | blur(100)
+  ELLIPSE "Ellipse 5" @107,19 8x8 | fill:#EAED2A
+  ELLIPSE "Ellipse 9" @-5,27 8x8 | fill:#FFD7E4
+  ELLIPSE "Ellipse 7" @298,17 8x8 | fill:#92DEFF
+  ELLIPSE "Ellipse 8" @202,92 4x4 | fill:#BE9FFF
+  ELLIPSE "Ellipse 6" @301,362 4x4 | fill:#7FFCAA
+  INSTANCE "Iconly/Bold/Arrow - Left" @306,648 24x24
+    INSTANCE "Iconly/Bold/Arrow - Left" @306,648 24x24
+      GROUP "Arrow - Left" @309,654 18x12
+        BOOLEAN_OPERATION "Arrow - Left" @309,654 18x12 | fill:#FFFFFF
+          VECTOR "Path" @317,654 10x12 | fill:#130F26
+          VECTOR "Path" @309,658 6x3 | fill:#130F26
+  TEXT "Welcome" @111,60 154x32 | text:"Welcome" font:Lexend Deca/600 32px ls:0 lh:40.0 | fill:#130F26
+  TEXT "It’s time to be productive" @88,99 213x32 | text:"It’s time to be productive " font:Lexend Deca/600 16px ls:0 lh:20.0 | fill:#130F26
+  ELLIPSE "Ellipse 11" @8,0 58x58 | grad:GRADIENT_LINEAR:#F0B646@0,#F0CB46@0.15@1 | blur(100)
+  ELLIPSE "Ellipse 3" @291,64 58x58 | grad:GRADIENT_LINEAR:#46BDF0@0,#46B3F0@0.15@1 | blur(100)
+  TEXT "Password" @101,440 77x20 | text:"Password" font:Lexend Deca/600 16px ls:0 lh:20.0 | fill:#A39ABF
+  RECTANGLE "Rectangle 1078" @0,175 375x659 | fill:#FFFFFF | r:[50,50,0,0]
+  TEXT "Enter Your Credentials to continue" @88,238 235x32 | text:"Enter Your Credentials to continue" font:Lexend Deca/600 13px ls:0 lh:16.3 | fill:#130F26
+  TEXT "Email Address" @101,351 114x20 | text:"Email Address" font:Lexend Deca/600 16px ls:0 lh:20.0 | fill:#A39ABF
+  TEXT "Sign Up" @88,208 163x32 | text:"Sign Up" font:Lexend Deca/600 24px ls:0 lh:30.0 | fill:#130F26
+  FRAME "stash:signin" @43,217 24x24
+    VECTOR "Vector" @46,225 11x8 | fill:#5F33E1
+    VECTOR "Vector" @49,220 14x18 | fill:#5F33E1
+  ELLIPSE "Ellipse 30" @35,209 41x40 | fill:#5F33E1
+  LINE "Line 1" @35,286 303x0 | stroke:#000000 w1 CENTER
+  TEXT "Email" @54,307 46x20 | text:"Email" font:Lexend Deca/600 16px ls:0 lh:20.0 | fill:#000000
+  TEXT "Password" @51,392 77x20 | text:"Password" font:Lexend Deca/600 16px ls:0 lh:20.0 | fill:#000000
+  RECTANGLE "Rectangle 1079" @50,339 263x40 | fill:#AB94FF | stroke:#AB94FF w2 INSIDE | r:10
+  RECTANGLE "Rectangle 1080" @49,428 263x40 | fill:#AB94FF | stroke:#AB94FF w2 INSIDE | r:10
+  TEXT "Confirm Password" @54,485 146x20 | text:"Confirm Password" font:Lexend Deca/600 16px ls:0 lh:20.0 | fill:#000000
+  RECTANGLE "Rectangle 1081" @52,521 263x40 | fill:#AB94FF | stroke:#AB94FF w2 INSIDE | r:10
+  FRAME "material-symbols:person" @64,347 24x24
+    VECTOR "Vector" @68,351 16x16 | fill:#000000
+  FRAME "mdi:password-outline" @64,436 24x24
+    VECTOR "Vector" @68,437 16x21 | fill:#000000
+  TEXT "Password" @102,533 146x20 | text:"Confirm Password" font:Lexend Deca/600 16px ls:0 lh:20.0 | fill:#A39ABF
+  FRAME "mdi:password-outline" @65,529 24x24
+    VECTOR "Vector" @69,530 16x21 | fill:#000000
+  VECTOR "Rectangle 1" @35,626 309x52 | fill:#5F33E1 | r:14
+  ELLIPSE "Ellipse 17" @28,673 310x7 | fill:#5F33E1 | blur(30)
+  TEXT "Let’s Start" @132,640 98x24 | text:"Let’s Start" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  INSTANCE "Iconly/Bold/Arrow - Left" @297,642 24x24
+    INSTANCE "Iconly/Bold/Arrow - Left" @297,642 24x24
+      GROUP "Arrow - Left" @300,648 18x12
+        BOOLEAN_OPERATION "Arrow - Left" @300,648 18x12 | fill:#FFFFFF
+          VECTOR "Path" @308,648 10x12 | fill:#130F26
+          VECTOR "Path" @300,652 6x3 | fill:#130F26
+
+===== FRAME: home (1:57) 375x812 =====
+FRAME "home" @0,0 375x812 | fill:#FFFFFF
+  GROUP "Group 1" @-29,-14 451x839 | op:0.800000011920929
+    ELLIPSE "Ellipse 1" @333,232 60x60 | grad:GRADIENT_LINEAR:#7C46F0@0,#7C46F0@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 3" @-29,540 96x96 | grad:GRADIENT_LINEAR:#46BDF0@0,#46B3F0@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 12" @72,210 74x74 | grad:GRADIENT_LINEAR:#5F27FF@0,#CAB8FF@1 | blur(150)
+    ELLIPSE "Ellipse 11" @240,767 58x58 | grad:GRADIENT_LINEAR:#F0B646@0,#F0CB46@0.15@1 | blur(130)
+    ELLIPSE "Ellipse 2" @-16,-14 70x70 | grad:GRADIENT_LINEAR:#46F080@0,#46F08A@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 4" @304,331 118x118 | grad:GRADIENT_LINEAR:#EDF046@0,#F0E946@0.15@1 | blur(150)
+  ELLIPSE "Ellipse 15" @22,28 46x46 | fill:#D9D9D9 img:901210ec7ed8354f0381048e36ad313086274aaf
+  GROUP "Group 3" @84,28 52x46 | r:[0,0,0,0]
+    TEXT "Hello!" @84,28 38x18 | text:"Hello!" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+    TEXT "USER" @84,50 52x24 | text:"USER" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  RECTANGLE "Rectangle 1036" @22,98 331x146 | fill:#5F33E1 | r:24 | shadow(#000000@0.03,0,0,20,spread:undefined)
+  RECTANGLE "Rectangle 1038" @22,308 202x101 | fill:#E7F3FF | r:19
+  RECTANGLE "Rectangle 1041" @240,308 202x101 | fill:#FFE9E1 | r:19
+  TEXT "Your Today is Almost Done!" @55,120 91x36 | text:"Your Today is\nAlmost Done!" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#FFFFFF
+  VECTOR "Rectangle 1037" @44,184 111x38 | fill:#EEE9FF | r:9
+  TEXT "View Tasks" @64,194 77x18 | text:"View Tasks" font:Lexend Deca/600 14px ls:0 lh:17.5 | fill:#5F33E1
+  ELLIPSE "Ellipse 16" @205,133 76x76 | fill:#8764FF
+  ELLIPSE "Ellipse 17" @205,133 76x76 | fill:#EEE9FF
+  TEXT "85%" @229,162 28x18 | text:"85%" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#FFFFFF
+  COMPONENT "vuesax/bold/notification" @329,39 24x24
+    GROUP "vuesax/bold/notification" @329,39 24x24
+      GROUP "notification" @329,39 24x24
+        VECTOR "Vector" @333,41 15x17 | fill:#24252C
+        VECTOR "Vector" @338,59 6x2 | fill:#24252C
+        VECTOR "Vector" @329,39 24x24 | op:0
+    ELLIPSE "Ellipse 28" @342,39 8x8 | fill:#5F33E1
+  COMPONENT "vuesax/bulk/more" @313,114 24x24
+    GROUP "vuesax/bulk/more" @313,114 24x24
+      GROUP "more" @313,114 24x24
+        VECTOR "Vector" @315,116 20x20 | fill:#FFFFFF | op:0.4000000059604645
+        VECTOR "Vector" @324,125 3x3 | fill:#FFFFFF
+        VECTOR "Vector" @319,125 3x3 | fill:#FFFFFF
+        VECTOR "Vector" @329,125 3x3 | fill:#FFFFFF
+        VECTOR "Vector" @313,114 24x24 | op:0
+  TEXT "In Progress" @19,268 111x24 | text:"In Progress" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  TEXT "Task Groups" @22,425 118x24 | text:"Task Groups" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  ELLIPSE "Ellipse 18" @136,273 16x16 | fill:#EEE9FF
+  ELLIPSE "Ellipse 19" @146,430 16x16 | fill:#EEE9FF
+  TEXT "6" @141,274 7x14 | text:"6" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#5F33E1
+  TEXT "4" @151,431 7x14 | text:"4" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#5F33E1
+  TEXT "Office Project" @38,324 74x14 | text:"Office Project" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#6E6A7C
+  TEXT "Personal Project" @256,324 87x14 | text:"Personal Project" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#6E6A7C
+  TEXT "Grocery shopping app design" @38,350 152x36 | text:"Grocery shopping app\ndesign" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#000000
+  TEXT "Uber Eats redesign challange" @256,350 130x36 | text:"Uber Eats redesign\nchallange" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#000000
+  RECTANGLE "Rectangle 1044" @22,465 331x66 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1048" @22,547 331x66 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1049" @22,629 331x66 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1051" @22,706 331x66 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  TEXT "Office Project" @84,481 94x18 | text:"Office Project" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "Personal Project" @84,563 111x18 | text:"Personal Project" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "Daily Study" @84,645 79x18 | text:"Daily Study" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "Daily Study" @84,732 79x18 | text:"Daily Study" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "23 Tasks" @84,501 44x14 | text:"23 Tasks" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#6E6A7C
+  TEXT "30 Tasks" @84,583 45x14 | text:"30 Tasks" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#6E6A7C
+  TEXT "30 Tasks" @84,665 45x14 | text:"30 Tasks" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#6E6A7C
+  TEXT "3 Tasks" @86,754 38x14 | text:"3 Tasks" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#6E6A7C
+  RECTANGLE "Rectangle 1047" @38,481 34x34 | fill:#FFE4F2 | r:9
+  INSTANCE "vuesax/bold/briefcase" @45,488 20x20
+    GROUP "vuesax/bold/briefcase" @45,488 20x20 | r:[0,0,0,0]
+      VECTOR "Vector" @47,489 17x12 | fill:#F478B8 | r:[0,0,0,0]
+      VECTOR "Vector" @47,499 16x7 | fill:#F478B8 | r:[0,0,0,0]
+      VECTOR "Vector" @45,488 20x20 | op:0
+  RECTANGLE "Rectangle 1048" @38,563 34x34 | fill:#EDE4FF | r:9
+  RECTANGLE "Rectangle 1050" @38,645 34x34 | fill:#FFE6D4 | r:9
+  RECTANGLE "Rectangle 1052" @38,731 34x34 | fill:#FFF6D4 | r:9
+  COMPONENT "vuesax/bold/user-octagon" @45,570 20x20
+    GROUP "vuesax/bold/user-octagon" @45,570 20x20
+      GROUP "user-octagon" @45,570 20x20
+        VECTOR "Vector" @45,570 20x20 | op:0
+        VECTOR "Vector" @47,572 15x17 | fill:#9260F4
+  COMPONENT "vuesax/bold/book" @45,652 20x20
+    GROUP "vuesax/bold/book" @45,652 20x20
+      VECTOR "Vector" @56,654 8x15 | fill:#FF9142
+      VECTOR "Vector" @47,654 8x15 | fill:#FF9142
+      VECTOR "Vector" @45,652 20x20 | op:0
+  INSTANCE "vuesax/bold/book" @45,738 20x20
+    GROUP "vuesax/bold/book" @45,738 20x20
+      VECTOR "Vector" @56,740 8x15 | fill:#FFD12E
+      VECTOR "Vector" @47,740 8x15 | fill:#FFD12E
+      VECTOR "Vector" @45,738 20x20 | op:0
+  GROUP "Group 4" @0,739 375x78 | r:[0,0,0,0]
+    VECTOR "Rectangle 1035" @0,761 375x56 | fill:#EEE9FF | r:[22,22,0,0]
+    ELLIPSE "Ellipse 12" @166,739 44x44 | fill:#5F33E1 | shadow(#5F33E1@0.49,2,10,18,spread:undefined)
+    COMPONENT "vuesax/bold/home" @32,777 24x24 | shadow(#5F33E1@0.35,0,6,6,spread:undefined)
+      GROUP "vuesax/bold/home" @32,777 24x24
+        GROUP "home" @32,777 24x24
+          VECTOR "Vector" @34,779 20x20 | fill:#5F33E1
+          VECTOR "Vector" @32,777 24x24 | op:0
+    COMPONENT "vuesax/linear/add" @174,747 28x28
+      GROUP "vuesax/linear/add" @174,747 28x28
+        GROUP "add" @174,747 28x28
+          VECTOR "Vector" @181,761 14x0 | stroke:#FFFFFF w2 CENTER
+          VECTOR "Vector" @188,754 0x14 | stroke:#FFFFFF w2 CENTER
+          VECTOR "Vector" @174,747 28x28 | op:0
+    COMPONENT "vuesax/bulk/calendar" @99,777 24x24
+      GROUP "vuesax/bulk/calendar" @99,777 24x24
+        GROUP "calendar" @99,777 24x24
+          VECTOR "Vector" @99,777 24x24 | op:0
+          VECTOR "Vector" @102,778 18x7 | fill:#5F33E1
+          VECTOR "Vector" @102,787 18x12 | fill:#5F33E1 | op:0.4000000059604645
+          GROUP "Group" @107,790 2x2
+            VECTOR "Vector" @107,790 2x2 | fill:#5F33E1
+          GROUP "Group" @110,790 2x2
+            VECTOR "Vector" @110,790 2x2 | fill:#5F33E1
+          GROUP "Group" @114,790 2x2
+            VECTOR "Vector" @114,790 2x2 | fill:#5F33E1
+          GROUP "Group" @107,794 2x2
+            VECTOR "Vector" @107,794 2x2 | fill:#5F33E1
+          GROUP "Group" @110,794 2x2
+            VECTOR "Vector" @110,794 2x2 | fill:#5F33E1
+          GROUP "Group" @114,794 2x2
+            VECTOR "Vector" @114,794 2x2 | fill:#5F33E1
+    COMPONENT "vuesax/bulk/document-text" @253,777 24x24
+      GROUP "vuesax/bulk/document-text" @253,777 24x24
+        GROUP "document-text" @253,777 24x24
+          VECTOR "Vector" @256,779 19x20 | fill:#5F33E1 | op:0.4000000059604645
+          VECTOR "Vector" @268,779 7x7 | fill:#5F33E1
+          VECTOR "Vector" @260,789 8x2 | fill:#5F33E1
+          VECTOR "Vector" @260,793 6x2 | fill:#5F33E1
+          VECTOR "Vector" @253,777 24x24 | op:0
+    COMPONENT "vuesax/bulk/profile-2user" @319,777 24x24
+      GROUP "vuesax/bulk/profile-2user" @319,777 24x24
+        GROUP "profile-2user" @319,777 24x24
+          VECTOR "Vector" @323,779 10x9 | fill:#5F33E1 | op:0.4000000059604645
+          VECTOR "Vector" @321,790 14x9 | fill:#5F33E1
+          VECTOR "Vector" @333,781 6x7 | fill:#5F33E1 | op:0.4000000059604645
+          VECTOR "Vector" @333,789 8x7 | fill:#5F33E1
+          VECTOR "Vector" @319,777 24x24 | op:0
+  RECTANGLE "Rectangle 1053" @188,320 24x24 | fill:#FFE4F2 | r:7
+  INSTANCE "vuesax/bold/briefcase" @193,325 14x14
+    GROUP "vuesax/bold/briefcase" @193,325 14x14 | r:[0,0,0,0]
+      VECTOR "Vector" @194,326 12x9 | fill:#F478B8 | r:[0,0,0,0]
+      VECTOR "Vector" @194,333 11x5 | fill:#F478B8 | r:[0,0,0,0]
+      VECTOR "Vector" @193,325 14x14 | op:0
+
+===== FRAME: today's tasks (1:197) 375x812 =====
+FRAME "today's tasks" @0,0 375x812 | fill:#FFFFFF
+  GROUP "Group 1" @-29,-14 451x839 | op:0.800000011920929
+    ELLIPSE "Ellipse 1" @333,232 60x60 | grad:GRADIENT_LINEAR:#7C46F0@0,#7C46F0@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 3" @-29,540 96x96 | grad:GRADIENT_LINEAR:#46BDF0@0,#46B3F0@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 12" @72,210 74x74 | grad:GRADIENT_LINEAR:#5F27FF@0,#CAB8FF@1 | blur(150)
+    ELLIPSE "Ellipse 11" @240,767 58x58 | grad:GRADIENT_LINEAR:#F0B646@0,#F0CB46@0.15@1 | blur(130)
+    ELLIPSE "Ellipse 2" @-16,-14 70x70 | grad:GRADIENT_LINEAR:#46F080@0,#46F08A@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 4" @304,331 118x118 | grad:GRADIENT_LINEAR:#EDF046@0,#F0E946@0.15@1 | blur(150)
+  INSTANCE "Iconly/Bold/Arrow - Left" @22,28 24x24
+    INSTANCE "Iconly/Bold/Arrow - Left" @22,28 24x24
+      GROUP "Arrow - Left" @25,34 18x12
+        BOOLEAN_OPERATION "Arrow - Left" @25,34 18x12 | fill:#24252C
+          VECTOR "Path" @25,34 10x12 | fill:#130F26
+          VECTOR "Path" @37,38 6x3 | fill:#130F26
+  TEXT "Today’s Tasks" @122,28 131x24 | text:"Today’s Tasks" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  INSTANCE "vuesax/bold/notification" @329,28 24x24
+    GROUP "vuesax/bold/notification" @329,28 24x24
+      GROUP "notification" @329,28 24x24
+        VECTOR "Vector" @333,30 15x17 | fill:#24252C
+        VECTOR "Vector" @338,48 6x2 | fill:#24252C
+        VECTOR "Vector" @329,28 24x24 | op:0
+    ELLIPSE "Ellipse 28" @342,28 8x8 | fill:#5F33E1
+  RECTANGLE "Rectangle 1054" @156,84 64x84 | fill:#5F33E1 | r:15
+  RECTANGLE "Rectangle 1055" @232,84 64x84 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1056" @308,84 64x84 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1057" @80,84 64x84 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1058" @4,84 64x84 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  TEXT "May" @175,92 23x14 | text:"May" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#FFFFFF
+  TEXT "May" @253,92 23x14 | text:"May" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "May" @328,92 23x14 | text:"May" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "May" @100,92 23x14 | text:"May" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "May" @24,92 23x14 | text:"May" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "Sun" @176,146 21x14 | text:"Sun" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#FFFFFF
+  TEXT "Mon" @253,146 23x14 | text:"Mon" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "Tue" @330,146 19x14 | text:"Tue" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "Sat" @102,146 19x14 | text:"Sat" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "Fri" @28,146 15x14 | text:"Fri" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "25" @176,114 22x24 | text:"25" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "26" @254,114 22x24 | text:"26" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  TEXT "27" @329,114 21x24 | text:"27" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  TEXT "24" @100,114 23x24 | text:"24" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  TEXT "23" @25,114 22x24 | text:"23" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  VECTOR "Rectangle 1037" @22,200 66x34 | fill:#5F33E1 | r:9
+  VECTOR "Rectangle 1059" @100,200 85x34 | fill:#EDE8FF | r:9
+  VECTOR "Rectangle 1060" @197,200 126x34 | fill:#EDE8FF | r:9
+  VECTOR "Rectangle 1061" @335,200 122x34 | fill:#EDE8FF | r:9
+  TEXT "All" @46,208 18x18 | text:"All" font:Lexend Deca/600 14px ls:0 lh:17.5 | fill:#FFFFFF
+  TEXT "To do" @124,208 37x18 | text:"To do" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#5F33E1
+  TEXT "In Progress" @221,208 78x18 | text:"In Progress" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#5F33E1
+  TEXT "Completed" @359,208 74x18 | text:"Completed" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#5F33E1
+  RECTANGLE "Rectangle 1044" @22,262 341x158 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1063" @25,441 341x158 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1066" @22,612 341x158 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  TEXT "Market Research" @38,300 115x18 | text:"Market Research" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "Competitive Analysis" @41,479 143x18 | text:"Competitive Analysis" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "Create Low-fidelity Wireframe" @38,650 206x18 | text:"Create Low-fidelity Wireframe" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "Grocery shopping app design" @38,278 158x14 | text:"Grocery shopping app design" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#6E6A7C
+  TEXT "Grocery shopping app design" @41,457 158x14 | text:"Grocery shopping app design" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#6E6A7C
+  TEXT "Uber Eats redesign challange" @38,628 157x14 | text:"Uber Eats redesign challange" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#6E6A7C
+  TEXT "10:00 AM" @58,326 49x14 | text:"10:00 AM" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#AB94FF
+  TEXT "12:00 PM" @61,505 47x14 | text:"12:00 PM" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#AB94FF
+  TEXT "07:00 PM" @58,676 49x14 | text:"07:00 PM" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#AB94FF
+  RECTANGLE "Rectangle 1053" @317,274 24x24 | fill:#FFE4F2 | r:7
+  RECTANGLE "Rectangle 1064" @320,453 24x24 | fill:#FFE4F2 | r:7
+  INSTANCE "vuesax/bold/briefcase" @322,279 14x14
+    GROUP "vuesax/bold/briefcase" @322,279 14x14 | r:[0,0,0,0]
+      VECTOR "Vector" @323,280 12x9 | fill:#F478B8 | r:[0,0,0,0]
+      VECTOR "Vector" @323,287 11x5 | fill:#F478B8 | r:[0,0,0,0]
+      VECTOR "Vector" @322,279 14x14 | op:0
+  INSTANCE "vuesax/bold/briefcase" @325,458 14x14
+    GROUP "vuesax/bold/briefcase" @325,458 14x14 | r:[0,0,0,0]
+      VECTOR "Vector" @326,459 12x9 | fill:#F478B8 | r:[0,0,0,0]
+      VECTOR "Vector" @326,466 11x5 | fill:#F478B8 | r:[0,0,0,0]
+      VECTOR "Vector" @325,458 14x14 | op:0
+  INSTANCE "Iconly/Bold/Time Circle" @38,326 14x14
+    GROUP "Time Circle" @39,327 12x12
+      BOOLEAN_OPERATION "Time Circle" @39,327 12x12 | fill:#AB94FF
+        VECTOR "Path" @44,330 3x5
+        VECTOR "Path" @39,327 12x12
+  INSTANCE "Iconly/Bold/Time Circle" @41,505 14x14
+    GROUP "Time Circle" @42,506 12x12
+      BOOLEAN_OPERATION "Time Circle" @42,506 12x12 | fill:#AB94FF
+        VECTOR "Path" @47,509 3x5
+        VECTOR "Path" @42,506 12x12
+  INSTANCE "Iconly/Bold/Time Circle" @38,676 14x14
+    GROUP "Time Circle" @39,677 12x12
+      BOOLEAN_OPERATION "Time Circle" @39,677 12x12 | fill:#AB94FF
+        VECTOR "Path" @44,680 3x5
+        VECTOR "Path" @39,677 12x12
+  RECTANGLE "Rectangle 1062" @306,326 35x14 | fill:#EDE8FF | r:7
+  RECTANGLE "Rectangle 1065" @281,505 63x14 | fill:#FFE9E1 | r:7
+  RECTANGLE "Rectangle 1068" @304,676 37x14 | fill:#E3F2FF | r:7
+  TEXT "Done" @312,327 23x11 | text:"Done" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#5F33E1
+  TEXT "In Progress" @287,506 51x11 | text:"In Progress" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#FF7D53
+  TEXT "To-do" @310,677 25x11 | text:"To-do" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#0087FF
+  RECTANGLE "Rectangle 1048" @317,624 24x24 | fill:#EDE4FF | r:7
+  INSTANCE "vuesax/bold/user-octagon" @322,629 14x14
+    GROUP "vuesax/bold/user-octagon" @322,629 14x14
+      GROUP "user-octagon" @322,629 14x14
+        VECTOR "Vector" @322,629 14x14 | op:0
+        VECTOR "Vector" @324,630 11x12 | fill:#9260F4
+  GROUP "Group 5" @0,734 375x78 | r:[0,0,0,0]
+    VECTOR "Rectangle 1035" @0,756 375x56 | fill:#EEE9FF | r:[22,22,0,0]
+    ELLIPSE "Ellipse 12" @166,734 44x44 | fill:#5F33E1 | shadow(#5F33E1@0.49,2,10,18,spread:undefined)
+    INSTANCE "vuesax/linear/add" @174,742 28x28
+      GROUP "vuesax/linear/add" @174,742 28x28
+        GROUP "add" @174,742 28x28
+          VECTOR "Vector" @181,756 14x0 | stroke:#FFFFFF w2 CENTER
+          VECTOR "Vector" @188,749 0x14 | stroke:#FFFFFF w2 CENTER
+          VECTOR "Vector" @174,742 28x28 | op:0
+    INSTANCE "vuesax/bulk/document-text" @253,772 24x24
+      GROUP "vuesax/bulk/document-text" @253,772 24x24
+        GROUP "document-text" @253,772 24x24
+          VECTOR "Vector" @256,774 19x20 | fill:#5F33E1 | op:0.4000000059604645
+          VECTOR "Vector" @268,774 7x7 | fill:#5F33E1
+          VECTOR "Vector" @260,784 8x2 | fill:#5F33E1
+          VECTOR "Vector" @260,788 6x2 | fill:#5F33E1
+          VECTOR "Vector" @253,772 24x24 | op:0
+    INSTANCE "vuesax/bulk/profile-2user" @319,772 24x24
+      GROUP "vuesax/bulk/profile-2user" @319,772 24x24
+        GROUP "profile-2user" @319,772 24x24
+          VECTOR "Vector" @323,774 10x9 | fill:#5F33E1 | op:0.4000000059604645
+          VECTOR "Vector" @321,785 14x9 | fill:#5F33E1
+          VECTOR "Vector" @333,776 6x7 | fill:#5F33E1 | op:0.4000000059604645
+          VECTOR "Vector" @333,784 8x7 | fill:#5F33E1
+          VECTOR "Vector" @319,772 24x24 | op:0
+    COMPONENT "vuesax/bold/calendar" @99,772 24x24 | shadow(#5F33E1@0.35,0,6,6,spread:undefined)
+      GROUP "vuesax/bold/calendar" @99,772 24x24
+        GROUP "calendar" @99,772 24x24
+          VECTOR "Vector" @99,772 24x24 | op:0
+          VECTOR "Vector" @102,773 18x7 | fill:#5F33E1
+          VECTOR "Vector" @102,782 18x12 | fill:#5F33E1
+    COMPONENT "vuesax/bulk/home" @32,772 24x24
+      GROUP "vuesax/bulk/home" @32,772 24x24
+        GROUP "home" @32,772 24x24
+          VECTOR "Vector" @34,774 20x20 | fill:#5F33E1 | op:0.4000000059604645
+          VECTOR "Vector" @43,786 2x5 | fill:#5F33E1
+          VECTOR "Vector" @32,772 24x24 | op:0
+  ELLIPSE "Ellipse 19" @40,400 310x6 | fill:#5F33E1 | blur(30)
+  VECTOR "Rectangle 1083" @38,357 140x43 | fill:#5F33E1 | r:14
+  TEXT "Edit" @90,368 38x21 | text:"Edit" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  VECTOR "Rectangle 1084" @201,357 140x43 | fill:#CE2424 | r:14
+  VECTOR "Rectangle 1085" @43,357 121x43 | fill:#5F33E1 | r:14
+  TEXT "Edit" @90,368 38x21 | text:"Edit" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "Delete" @240,368 61x21 | text:"Delete " font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  VECTOR "Rectangle 1086" @39,539 140x43 | fill:#5F33E1 | r:14
+  VECTOR "Rectangle 1087" @202,539 140x43 | fill:#CE2424 | r:14
+  VECTOR "Rectangle 1088" @44,539 121x43 | fill:#5F33E1 | r:14
+  TEXT "Delete" @241,550 61x21 | text:"Delete " font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "Edit" @90,550 38x21 | text:"Edit" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  VECTOR "Rectangle 1089" @39,699 140x43 | fill:#5F33E1 | r:14
+  VECTOR "Rectangle 1090" @202,699 140x43 | fill:#CE2424 | r:14
+  TEXT "Delete" @241,710 61x21 | text:"Delete " font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "Edit" @90,710 38x21 | text:"Edit" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+
+===== FRAME: Delete Project (8:324) 375x812 =====
+FRAME "Delete Project" @0,0 375x812 | fill:#FFFFFF
+  GROUP "Group 1" @-29,-14 451x839 | op:0.800000011920929
+    ELLIPSE "Ellipse 1" @333,232 60x60 | grad:GRADIENT_LINEAR:#7C46F0@0,#7C46F0@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 3" @-29,540 96x96 | grad:GRADIENT_LINEAR:#46BDF0@0,#46B3F0@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 12" @72,210 74x74 | grad:GRADIENT_LINEAR:#5F27FF@0,#CAB8FF@1 | blur(150)
+    ELLIPSE "Ellipse 11" @240,767 58x58 | grad:GRADIENT_LINEAR:#F0B646@0,#F0CB46@0.15@1 | blur(130)
+    ELLIPSE "Ellipse 2" @-16,-14 70x70 | grad:GRADIENT_LINEAR:#46F080@0,#46F08A@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 4" @304,331 118x118 | grad:GRADIENT_LINEAR:#EDF046@0,#F0E946@0.15@1 | blur(150)
+  INSTANCE "Iconly/Bold/Arrow - Left" @22,28 24x24
+    INSTANCE "Iconly/Bold/Arrow - Left" @22,28 24x24
+      GROUP "Arrow - Left" @25,34 18x12
+        BOOLEAN_OPERATION "Arrow - Left" @25,34 18x12 | fill:#24252C
+          VECTOR "Path" @25,34 10x12 | fill:#130F26
+          VECTOR "Path" @37,38 6x3 | fill:#130F26
+  TEXT "Today’s Tasks" @122,28 131x24 | text:"Today’s Tasks" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  INSTANCE "vuesax/bold/notification" @329,28 24x24
+    GROUP "vuesax/bold/notification" @329,28 24x24
+      GROUP "notification" @329,28 24x24
+        VECTOR "Vector" @333,30 15x17 | fill:#24252C
+        VECTOR "Vector" @338,48 6x2 | fill:#24252C
+        VECTOR "Vector" @329,28 24x24 | op:0
+    ELLIPSE "Ellipse 28" @342,28 8x8 | fill:#5F33E1
+  RECTANGLE "Rectangle 1054" @156,84 64x84 | fill:#5F33E1 | r:15
+  RECTANGLE "Rectangle 1055" @232,84 64x84 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1056" @308,84 64x84 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1057" @80,84 64x84 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1058" @4,84 64x84 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  TEXT "May" @175,92 23x14 | text:"May" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#FFFFFF
+  TEXT "May" @253,92 23x14 | text:"May" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "May" @328,92 23x14 | text:"May" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "May" @100,92 23x14 | text:"May" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "May" @24,92 23x14 | text:"May" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "Sun" @176,146 21x14 | text:"Sun" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#FFFFFF
+  TEXT "Mon" @253,146 23x14 | text:"Mon" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "Tue" @330,146 19x14 | text:"Tue" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "Sat" @102,146 19x14 | text:"Sat" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "Fri" @28,146 15x14 | text:"Fri" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  TEXT "25" @176,114 22x24 | text:"25" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "26" @254,114 22x24 | text:"26" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  TEXT "27" @329,114 21x24 | text:"27" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  TEXT "24" @100,114 23x24 | text:"24" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  TEXT "23" @25,114 22x24 | text:"23" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  VECTOR "Rectangle 1037" @22,200 66x34 | fill:#5F33E1 | r:9
+  VECTOR "Rectangle 1059" @100,200 85x34 | fill:#EDE8FF | r:9
+  VECTOR "Rectangle 1060" @197,200 126x34 | fill:#EDE8FF | r:9
+  VECTOR "Rectangle 1061" @335,200 122x34 | fill:#EDE8FF | r:9
+  TEXT "All" @46,208 18x18 | text:"All" font:Lexend Deca/600 14px ls:0 lh:17.5 | fill:#FFFFFF
+  TEXT "To do" @124,208 37x18 | text:"To do" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#5F33E1
+  TEXT "In Progress" @221,208 78x18 | text:"In Progress" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#5F33E1
+  TEXT "Completed" @359,208 74x18 | text:"Completed" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#5F33E1
+  RECTANGLE "Rectangle 1044" @22,262 341x158 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1063" @25,441 341x158 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1066" @22,612 341x158 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  TEXT "Market Research" @38,300 115x18 | text:"Market Research" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "Competitive Analysis" @41,479 143x18 | text:"Competitive Analysis" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "Create Low-fidelity Wireframe" @38,650 206x18 | text:"Create Low-fidelity Wireframe" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "Grocery shopping app design" @38,278 158x14 | text:"Grocery shopping app design" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#6E6A7C
+  TEXT "Grocery shopping app design" @41,457 158x14 | text:"Grocery shopping app design" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#6E6A7C
+  TEXT "Uber Eats redesign challange" @38,628 157x14 | text:"Uber Eats redesign challange" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#6E6A7C
+  TEXT "10:00 AM" @58,326 49x14 | text:"10:00 AM" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#AB94FF
+  TEXT "12:00 PM" @61,505 47x14 | text:"12:00 PM" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#AB94FF
+  TEXT "07:00 PM" @58,676 49x14 | text:"07:00 PM" font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#AB94FF
+  RECTANGLE "Rectangle 1053" @317,274 24x24 | fill:#FFE4F2 | r:7
+  RECTANGLE "Rectangle 1064" @320,453 24x24 | fill:#FFE4F2 | r:7
+  INSTANCE "vuesax/bold/briefcase" @322,279 14x14
+    GROUP "vuesax/bold/briefcase" @322,279 14x14 | r:[0,0,0,0]
+      VECTOR "Vector" @323,280 12x9 | fill:#F478B8 | r:[0,0,0,0]
+      VECTOR "Vector" @323,287 11x5 | fill:#F478B8 | r:[0,0,0,0]
+      VECTOR "Vector" @322,279 14x14 | op:0
+  INSTANCE "vuesax/bold/briefcase" @325,458 14x14
+    GROUP "vuesax/bold/briefcase" @325,458 14x14 | r:[0,0,0,0]
+      VECTOR "Vector" @326,459 12x9 | fill:#F478B8 | r:[0,0,0,0]
+      VECTOR "Vector" @326,466 11x5 | fill:#F478B8 | r:[0,0,0,0]
+      VECTOR "Vector" @325,458 14x14 | op:0
+  INSTANCE "Iconly/Bold/Time Circle" @38,326 14x14
+    GROUP "Time Circle" @39,327 12x12
+      BOOLEAN_OPERATION "Time Circle" @39,327 12x12 | fill:#AB94FF
+        VECTOR "Path" @44,330 3x5
+        VECTOR "Path" @39,327 12x12
+  INSTANCE "Iconly/Bold/Time Circle" @41,505 14x14
+    GROUP "Time Circle" @42,506 12x12
+      BOOLEAN_OPERATION "Time Circle" @42,506 12x12 | fill:#AB94FF
+        VECTOR "Path" @47,509 3x5
+        VECTOR "Path" @42,506 12x12
+  INSTANCE "Iconly/Bold/Time Circle" @38,676 14x14
+    GROUP "Time Circle" @39,677 12x12
+      BOOLEAN_OPERATION "Time Circle" @39,677 12x12 | fill:#AB94FF
+        VECTOR "Path" @44,680 3x5
+        VECTOR "Path" @39,677 12x12
+  RECTANGLE "Rectangle 1062" @306,326 35x14 | fill:#EDE8FF | r:7
+  RECTANGLE "Rectangle 1065" @281,505 63x14 | fill:#FFE9E1 | r:7
+  RECTANGLE "Rectangle 1068" @304,676 37x14 | fill:#E3F2FF | r:7
+  TEXT "Done" @312,327 23x11 | text:"Done" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#5F33E1
+  TEXT "In Progress" @287,506 51x11 | text:"In Progress" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#FF7D53
+  TEXT "To-do" @310,677 25x11 | text:"To-do" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#0087FF
+  RECTANGLE "Rectangle 1048" @317,624 24x24 | fill:#EDE4FF | r:7
+  INSTANCE "vuesax/bold/user-octagon" @322,629 14x14
+    GROUP "vuesax/bold/user-octagon" @322,629 14x14
+      GROUP "user-octagon" @322,629 14x14
+        VECTOR "Vector" @322,629 14x14 | op:0
+        VECTOR "Vector" @324,630 11x12 | fill:#9260F4
+  GROUP "Group 5" @0,734 375x78 | r:[0,0,0,0]
+    VECTOR "Rectangle 1035" @0,756 375x56 | fill:#EEE9FF | r:[22,22,0,0]
+    ELLIPSE "Ellipse 12" @166,734 44x44 | fill:#5F33E1 | shadow(#5F33E1@0.49,2,10,18,spread:undefined)
+    INSTANCE "vuesax/linear/add" @174,742 28x28
+      GROUP "vuesax/linear/add" @174,742 28x28
+        GROUP "add" @174,742 28x28
+          VECTOR "Vector" @181,756 14x0 | stroke:#FFFFFF w2 CENTER
+          VECTOR "Vector" @188,749 0x14 | stroke:#FFFFFF w2 CENTER
+          VECTOR "Vector" @174,742 28x28 | op:0
+    INSTANCE "vuesax/bulk/document-text" @253,772 24x24
+      GROUP "vuesax/bulk/document-text" @253,772 24x24
+        GROUP "document-text" @253,772 24x24
+          VECTOR "Vector" @256,774 19x20 | fill:#5F33E1 | op:0.4000000059604645
+          VECTOR "Vector" @268,774 7x7 | fill:#5F33E1
+          VECTOR "Vector" @260,784 8x2 | fill:#5F33E1
+          VECTOR "Vector" @260,788 6x2 | fill:#5F33E1
+          VECTOR "Vector" @253,772 24x24 | op:0
+    INSTANCE "vuesax/bulk/profile-2user" @319,772 24x24
+      GROUP "vuesax/bulk/profile-2user" @319,772 24x24
+        GROUP "profile-2user" @319,772 24x24
+          VECTOR "Vector" @323,774 10x9 | fill:#5F33E1 | op:0.4000000059604645
+          VECTOR "Vector" @321,785 14x9 | fill:#5F33E1
+          VECTOR "Vector" @333,776 6x7 | fill:#5F33E1 | op:0.4000000059604645
+          VECTOR "Vector" @333,784 8x7 | fill:#5F33E1
+          VECTOR "Vector" @319,772 24x24 | op:0
+    INSTANCE "vuesax/bold/calendar" @99,772 24x24 | shadow(#5F33E1@0.35,0,6,6,spread:undefined)
+      GROUP "vuesax/bold/calendar" @99,772 24x24
+        GROUP "calendar" @99,772 24x24
+          VECTOR "Vector" @99,772 24x24 | op:0
+          VECTOR "Vector" @102,773 18x7 | fill:#5F33E1
+          VECTOR "Vector" @102,782 18x12 | fill:#5F33E1
+    INSTANCE "vuesax/bulk/home" @32,772 24x24
+      GROUP "vuesax/bulk/home" @32,772 24x24
+        GROUP "home" @32,772 24x24
+          VECTOR "Vector" @34,774 20x20 | fill:#5F33E1 | op:0.4000000059604645
+          VECTOR "Vector" @43,786 2x5 | fill:#5F33E1
+          VECTOR "Vector" @32,772 24x24 | op:0
+  ELLIPSE "Ellipse 19" @40,400 310x6 | fill:#5F33E1 | blur(30)
+  VECTOR "Rectangle 1083" @38,357 140x43 | fill:#5F33E1 | r:14
+  TEXT "Edit" @90,368 38x21 | text:"Edit" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  VECTOR "Rectangle 1084" @201,357 140x43 | fill:#CE2424 | r:14
+  VECTOR "Rectangle 1085" @43,357 121x43 | fill:#5F33E1 | r:14
+  TEXT "Edit" @90,368 38x21 | text:"Edit" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "Delete" @240,368 61x21 | text:"Delete " font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  VECTOR "Rectangle 1086" @39,539 140x43 | fill:#5F33E1 | r:14
+  VECTOR "Rectangle 1087" @202,539 140x43 | fill:#CE2424 | r:14
+  VECTOR "Rectangle 1088" @44,539 121x43 | fill:#5F33E1 | r:14
+  TEXT "Delete" @241,550 61x21 | text:"Delete " font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "Edit" @90,550 38x21 | text:"Edit" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  VECTOR "Rectangle 1089" @39,699 140x43 | fill:#5F33E1 | r:14
+  VECTOR "Rectangle 1090" @202,699 140x43 | fill:#CE2424 | r:14
+  TEXT "Delete" @241,710 61x21 | text:"Delete " font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "Edit" @90,710 38x21 | text:"Edit" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  RECTANGLE "Rectangle 1091" @0,0 372x812 | fill:#000000
+  RECTANGLE "Rectangle 1077" @36,331 299x118 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  ELLIPSE "Ellipse 17" @75,497 253x6 | fill:#5F33E1 | blur(30)
+  ELLIPSE "Ellipse 18" @76,513 253x6 | fill:#5F33E1 | blur(30)
+  VECTOR "Rectangle 1080" @191,391 131x48 | fill:#5F33E1 | r:14
+  VECTOR "Rectangle 1081" @54,391 131x48 | fill:#CE2424 | r:14
+  TEXT "Yes" @88,403 63x22 | text:"Yes" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "No" @232,403 50x22 | text:"No" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "Are You Sure ?" @55,350 257x23 | text:"Are You Sure ?" font:Lexend Deca/600 20px ls:0 lh:25.0 | fill:#000000
+
+===== FRAME: add project in task list (1:290) 375x812 =====
+FRAME "add project in task list" @0,0 375x812 | fill:#FFFFFF
+  GROUP "Group 1" @-29,-14 451x839 | op:0.800000011920929
+    ELLIPSE "Ellipse 1" @333,232 60x60 | grad:GRADIENT_LINEAR:#7C46F0@0,#7C46F0@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 3" @-29,540 96x96 | grad:GRADIENT_LINEAR:#46BDF0@0,#46B3F0@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 12" @72,210 74x74 | grad:GRADIENT_LINEAR:#5F27FF@0,#CAB8FF@1 | blur(150)
+    ELLIPSE "Ellipse 11" @240,767 58x58 | grad:GRADIENT_LINEAR:#F0B646@0,#F0CB46@0.15@1 | blur(130)
+    ELLIPSE "Ellipse 2" @-16,-14 70x70 | grad:GRADIENT_LINEAR:#46F080@0,#46F08A@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 4" @304,331 118x118 | grad:GRADIENT_LINEAR:#EDF046@0,#F0E946@0.15@1 | blur(150)
+  INSTANCE "Iconly/Bold/Arrow - Left" @22,28 24x24
+    INSTANCE "Iconly/Bold/Arrow - Left" @22,28 24x24
+      GROUP "Arrow - Left" @25,34 18x12
+        BOOLEAN_OPERATION "Arrow - Left" @25,34 18x12 | fill:#24252C
+          VECTOR "Path" @25,34 10x12 | fill:#130F26
+          VECTOR "Path" @37,38 6x3 | fill:#130F26
+  TEXT "Add Project" @132,28 111x24 | text:"Add Project" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  INSTANCE "vuesax/bold/notification" @329,28 24x24
+    GROUP "vuesax/bold/notification" @329,28 24x24
+      GROUP "notification" @329,28 24x24
+        VECTOR "Vector" @333,30 15x17 | fill:#24252C
+        VECTOR "Vector" @338,48 6x2 | fill:#24252C
+        VECTOR "Vector" @329,28 24x24 | op:0
+    ELLIPSE "Ellipse 28" @342,28 8x8 | fill:#5F33E1
+  RECTANGLE "Rectangle 1073" @22,215 331x63 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1075" @22,468 331x63 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1076" @22,555 331x63 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1074" @22,302 331x142 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  TEXT "Project Name" @38,231 60x11 | text:"Project Name" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#6E6A7C
+  TEXT "Star Date" @74,484 42x11 | text:"Star Date" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#6E6A7C
+  TEXT "End Date" @74,571 41x11 | text:"End Date" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#6E6A7C
+  TEXT "Description" @38,318 50x11 | text:"Description" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#6E6A7C
+  INSTANCE "Iconly/Bold/Arrow - Down 3" @313,487 24x24
+    INSTANCE "Iconly/Bold/Arrow - Down 2" @313,487 24x24
+      GROUP "Arrow - Down 2" @319,494 12x10
+        VECTOR "Arrow - Down 2" @319,494 12x10 | fill:#24252C
+  INSTANCE "Iconly/Bold/Arrow - Down 4" @313,574 24x24
+    INSTANCE "Iconly/Bold/Arrow - Down 2" @313,574 24x24
+      GROUP "Arrow - Down 2" @319,581 12x10
+        VECTOR "Arrow - Down 2" @319,581 12x10 | fill:#24252C
+  ELLIPSE "Ellipse 17" @34,777 310x7 | fill:#5F33E1 | blur(30)
+  VECTOR "Rectangle 1" @22,730 331x52 | fill:#5F33E1 | r:14
+  TEXT "Add Project" @132,744 111x24 | text:"Add Project" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "Grocery Shopping App" @38,244 155x18 | text:"Grocery Shopping App" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "01 May, 2022" @74,497 88x18 | text:"01 May, 2022" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "30 June, 2022" @74,584 93x18 | text:"30 June, 2022" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "This application is designed for super shops. By using this application they can enlist all their products in one place and can deliver. Customers will get a one-stop solution for their daily shopping." @38,341 296x56 | text:"This application is designed for super shops. By using \nthis application they can enlist all their products in one \nplace and can deliver. Customers will get a one-stop \nsolution for their daily shopping." font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  INSTANCE "vuesax/bulk/calendar" @38,487 24x24
+    GROUP "vuesax/bulk/calendar" @38,487 24x24
+      GROUP "calendar" @38,487 24x24
+        VECTOR "Vector" @38,487 24x24 | op:0
+        VECTOR "Vector" @41,488 18x7 | fill:#5F33E1
+        VECTOR "Vector" @41,497 18x12 | fill:#5F33E1 | op:0.4000000059604645
+        GROUP "Group" @46,500 2x2
+          VECTOR "Vector" @46,500 2x2 | fill:#5F33E1
+        GROUP "Group" @49,500 2x2
+          VECTOR "Vector" @49,500 2x2 | fill:#5F33E1
+        GROUP "Group" @53,500 2x2
+          VECTOR "Vector" @53,500 2x2 | fill:#5F33E1
+        GROUP "Group" @46,504 2x2
+          VECTOR "Vector" @46,504 2x2 | fill:#5F33E1
+        GROUP "Group" @49,504 2x2
+          VECTOR "Vector" @49,504 2x2 | fill:#5F33E1
+        GROUP "Group" @53,504 2x2
+          VECTOR "Vector" @53,504 2x2 | fill:#5F33E1
+  INSTANCE "vuesax/bulk/calendar" @38,574 24x24
+    GROUP "vuesax/bulk/calendar" @38,574 24x24
+      GROUP "calendar" @38,574 24x24
+        VECTOR "Vector" @38,574 24x24 | op:0
+        VECTOR "Vector" @41,575 18x7 | fill:#5F33E1
+        VECTOR "Vector" @41,584 18x12 | fill:#5F33E1 | op:0.4000000059604645
+        GROUP "Group" @46,587 2x2
+          VECTOR "Vector" @46,587 2x2 | fill:#5F33E1
+        GROUP "Group" @49,587 2x2
+          VECTOR "Vector" @49,587 2x2 | fill:#5F33E1
+        GROUP "Group" @53,587 2x2
+          VECTOR "Vector" @53,587 2x2 | fill:#5F33E1
+        GROUP "Group" @46,591 2x2
+          VECTOR "Vector" @46,591 2x2 | fill:#5F33E1
+        GROUP "Group" @49,591 2x2
+          VECTOR "Vector" @49,591 2x2 | fill:#5F33E1
+        GROUP "Group" @53,591 2x2
+          VECTOR "Vector" @53,591 2x2 | fill:#5F33E1
+  RECTANGLE "Rectangle 1071" @22,128 331x63 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  GROUP "Group 7" @38,147 24x24 | r:[0,0,0,0]
+    RECTANGLE "Rectangle 1053" @38,147 24x24 | fill:#FFE4F2 | r:7
+    INSTANCE "vuesax/bold/briefcase" @43,152 14x14
+      GROUP "vuesax/bold/briefcase" @43,152 14x14 | r:[0,0,0,0]
+        VECTOR "Vector" @44,153 12x9 | fill:#F478B8 | r:[0,0,0,0]
+        VECTOR "Vector" @44,160 11x5 | fill:#F478B8 | r:[0,0,0,0]
+        VECTOR "Vector" @43,152 14x14 | op:0
+  GROUP "Group 6" @70,144 49x31 | r:[0,0,0,0]
+    TEXT "Task Group" @70,144 49x11 | text:"Task Group" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#6E6A7C
+    TEXT "Work" @70,157 38x18 | text:"Work" font:Lexend Deca/600 14px ls:0 lh:17.5 | fill:#24252C
+  INSTANCE "Iconly/Bold/Arrow - Down 3" @313,147 24x24
+    INSTANCE "Iconly/Bold/Arrow - Down 2" @313,147 24x24
+      GROUP "Arrow - Down 2" @319,154 12x10
+        VECTOR "Arrow - Down 2" @319,154 12x10 | fill:#24252C
+
+===== FRAME: Edit project in task list (2:165) 375x812 =====
+FRAME "Edit project in task list" @0,0 375x812 | fill:#FFFFFF
+  GROUP "Group 1" @-29,-14 451x839 | op:0.800000011920929
+    ELLIPSE "Ellipse 1" @333,232 60x60 | grad:GRADIENT_LINEAR:#7C46F0@0,#7C46F0@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 3" @-29,540 96x96 | grad:GRADIENT_LINEAR:#46BDF0@0,#46B3F0@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 12" @72,210 74x74 | grad:GRADIENT_LINEAR:#5F27FF@0,#CAB8FF@1 | blur(150)
+    ELLIPSE "Ellipse 11" @240,767 58x58 | grad:GRADIENT_LINEAR:#F0B646@0,#F0CB46@0.15@1 | blur(130)
+    ELLIPSE "Ellipse 2" @-16,-14 70x70 | grad:GRADIENT_LINEAR:#46F080@0,#46F08A@0.15@1 | blur(150)
+    ELLIPSE "Ellipse 4" @304,331 118x118 | grad:GRADIENT_LINEAR:#EDF046@0,#F0E946@0.15@1 | blur(150)
+  INSTANCE "Iconly/Bold/Arrow - Left" @22,28 24x24
+    INSTANCE "Iconly/Bold/Arrow - Left" @22,28 24x24
+      GROUP "Arrow - Left" @25,34 18x12
+        BOOLEAN_OPERATION "Arrow - Left" @25,34 18x12 | fill:#24252C
+          VECTOR "Path" @25,34 10x12 | fill:#130F26
+          VECTOR "Path" @37,38 6x3 | fill:#130F26
+  TEXT "Edit Project" @132,28 111x24 | text:"Edit Project" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#24252C
+  INSTANCE "vuesax/bold/notification" @329,28 24x24
+    GROUP "vuesax/bold/notification" @329,28 24x24
+      GROUP "notification" @329,28 24x24
+        VECTOR "Vector" @333,30 15x17 | fill:#24252C
+        VECTOR "Vector" @338,48 6x2 | fill:#24252C
+        VECTOR "Vector" @329,28 24x24 | op:0
+    ELLIPSE "Ellipse 28" @342,28 8x8 | fill:#5F33E1
+  RECTANGLE "Rectangle 1073" @22,167 331x63 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1075" @22,420 331x63 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1076" @22,507 331x63 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1074" @22,254 331x142 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  TEXT "Project Name" @38,183 60x11 | text:"Project Name" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#6E6A7C
+  TEXT "Star Date" @74,436 42x11 | text:"Star Date" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#6E6A7C
+  TEXT "End Date" @74,523 41x11 | text:"End Date" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#6E6A7C
+  TEXT "Description" @38,270 50x11 | text:"Description" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#6E6A7C
+  INSTANCE "Iconly/Bold/Arrow - Down 3" @313,439 24x24
+    INSTANCE "Iconly/Bold/Arrow - Down 2" @313,439 24x24
+      GROUP "Arrow - Down 2" @319,446 12x10
+        VECTOR "Arrow - Down 2" @319,446 12x10 | fill:#24252C
+  INSTANCE "Iconly/Bold/Arrow - Down 4" @313,526 24x24
+    INSTANCE "Iconly/Bold/Arrow - Down 2" @313,526 24x24
+      GROUP "Arrow - Down 2" @319,533 12x10
+        VECTOR "Arrow - Down 2" @319,533 12x10 | fill:#24252C
+  ELLIPSE "Ellipse 17" @34,777 310x7 | fill:#5F33E1 | blur(30)
+  VECTOR "Rectangle 1077" @192,725 161x52 | fill:#CE2424 | r:14
+  VECTOR "Rectangle 1078" @22,725 161x52 | fill:#5F33E1 | r:14
+  TEXT "Edit" @84,739 38x24 | text:"Edit" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  ELLIPSE "Ellipse 18" @34,777 310x7 | fill:#5F33E1 | blur(30)
+  VECTOR "Rectangle 1080" @192,725 161x52 | fill:#CE2424 | r:14
+  VECTOR "Rectangle 1081" @22,725 161x52 | fill:#5F33E1 | r:14
+  TEXT "Edit" @84,739 38x24 | text:"Edit" font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "Delete" @243,739 61x24 | text:"Delete " font:Lexend Deca/600 19px ls:0 lh:23.8 | fill:#FFFFFF
+  TEXT "Grocery Shopping App" @38,196 155x18 | text:"Grocery Shopping App" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "01 May, 2022" @74,449 88x18 | text:"01 May, 2022" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "30 June, 2022" @74,536 93x18 | text:"30 June, 2022" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  TEXT "This application is designed for super shops. By using this application they can enlist all their products in one place and can deliver. Customers will get a one-stop solution for their daily shopping." @38,293 296x56 | text:"This application is designed for super shops. By using \nthis application they can enlist all their products in one \nplace and can deliver. Customers will get a one-stop \nsolution for their daily shopping." font:Lexend Deca/400 11px ls:0 lh:13.8 | fill:#24252C
+  INSTANCE "vuesax/bulk/calendar" @38,439 24x24
+    GROUP "vuesax/bulk/calendar" @38,439 24x24
+      GROUP "calendar" @38,439 24x24
+        VECTOR "Vector" @38,439 24x24 | op:0
+        VECTOR "Vector" @41,440 18x7 | fill:#5F33E1
+        VECTOR "Vector" @41,449 18x12 | fill:#5F33E1 | op:0.4000000059604645
+        GROUP "Group" @46,452 2x2
+          VECTOR "Vector" @46,452 2x2 | fill:#5F33E1
+        GROUP "Group" @49,452 2x2
+          VECTOR "Vector" @49,452 2x2 | fill:#5F33E1
+        GROUP "Group" @53,452 2x2
+          VECTOR "Vector" @53,452 2x2 | fill:#5F33E1
+        GROUP "Group" @46,456 2x2
+          VECTOR "Vector" @46,456 2x2 | fill:#5F33E1
+        GROUP "Group" @49,456 2x2
+          VECTOR "Vector" @49,456 2x2 | fill:#5F33E1
+        GROUP "Group" @53,456 2x2
+          VECTOR "Vector" @53,456 2x2 | fill:#5F33E1
+  INSTANCE "vuesax/bulk/calendar" @38,526 24x24
+    GROUP "vuesax/bulk/calendar" @38,526 24x24
+      GROUP "calendar" @38,526 24x24
+        VECTOR "Vector" @38,526 24x24 | op:0
+        VECTOR "Vector" @41,527 18x7 | fill:#5F33E1
+        VECTOR "Vector" @41,536 18x12 | fill:#5F33E1 | op:0.4000000059604645
+        GROUP "Group" @46,539 2x2
+          VECTOR "Vector" @46,539 2x2 | fill:#5F33E1
+        GROUP "Group" @49,539 2x2
+          VECTOR "Vector" @49,539 2x2 | fill:#5F33E1
+        GROUP "Group" @53,539 2x2
+          VECTOR "Vector" @53,539 2x2 | fill:#5F33E1
+        GROUP "Group" @46,543 2x2
+          VECTOR "Vector" @46,543 2x2 | fill:#5F33E1
+        GROUP "Group" @49,543 2x2
+          VECTOR "Vector" @49,543 2x2 | fill:#5F33E1
+        GROUP "Group" @53,543 2x2
+          VECTOR "Vector" @53,543 2x2 | fill:#5F33E1
+  RECTANGLE "Rectangle 1071" @22,80 331x63 | fill:#FFFFFF | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  RECTANGLE "Rectangle 1079" @19,594 331x63 | fill:#5F33E1 | r:15 | shadow(#000000@0.04,0,4,32,spread:undefined)
+  TEXT "Completed" @74,622 74x18 | text:"Completed" font:Lexend Deca/400 14px ls:0 lh:17.5 | fill:#24252C
+  GROUP "Group 7" @38,99 24x24 | r:[0,0,0,0]
+    RECTANGLE "Rectangle 1053" @38,99 24x24 | fill:#FFE4F2 | r:7
+    INSTANCE "vuesax/bold/briefcase" @43,104 14x14
+      GROUP "vuesax/bold/briefcase" @43,104 14x14 | r:[0,0,0,0]
+        VECTOR "Vector" @44,105 12x9 | fill:#F478B8 | r:[0,0,0,0]
+        VECTOR "Vector" @44,112 11x5 | fill:#F478B8 | r:[0,0,0,0]
+        VECTOR "Vector" @43,104 14x14 | op:0
+  GROUP "Group 6" @70,96 49x31 | r:[0,0,0,0]
+    TEXT "Task Group" @70,96 49x11 | text:"Task Group" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#6E6A7C
+    TEXT "Work" @70,109 38x18 | text:"Work" font:Lexend Deca/600 14px ls:0 lh:17.5 | fill:#24252C
+  INSTANCE "Iconly/Bold/Arrow - Down 3" @313,99 24x24
+    INSTANCE "Iconly/Bold/Arrow - Down 2" @313,99 24x24
+      GROUP "Arrow - Down 2" @319,106 12x10
+        VECTOR "Arrow - Down 2" @319,106 12x10 | fill:#24252C
+  FRAME "fluent:status-16-filled" @36,615 24x24
+    VECTOR "Vector" @39,616 20x20 | fill:#5F33E1
+  TEXT "Status" @74,609 28x11 | text:"Status" font:Lexend Deca/400 9px ls:0 lh:11.3 | fill:#6E6A7C
+  INSTANCE "Iconly/Bold/Arrow - Down 5" @313,618 24x24
+    INSTANCE "Iconly/Bold/Arrow - Down 2" @313,618 24x24
+      GROUP "Arrow - Down 2" @319,625 12x10
+        VECTOR "Arrow - Down 2" @319,625 12x10 | fill:#24252C
