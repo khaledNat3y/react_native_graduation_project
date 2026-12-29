@@ -13,7 +13,7 @@ import { CardShadow, Palette } from '@/constants/design';
 import { useRemoteData } from '@/hooks/use-remote-data';
 import { categoryApi, plannerApi, taskApi } from '@/services/api';
 import { useAuth } from '@/services/auth';
-import { Category, extractCategories, extractTasks, Task, TaskPriority } from '@/types';
+import { Category, extractCategories, extractTasks, parseApiDate, Task, TaskPriority } from '@/types';
 
 const FILTERS = ['All', 'To do', 'In Progress', 'Completed'] as const;
 type Filter = (typeof FILTERS)[number];
@@ -39,9 +39,8 @@ function startOfWeek(d: Date) {
 }
 
 function formatDue(due?: string | null) {
-  if (!due) return 'No date';
-  const date = new Date(due);
-  if (isNaN(date.getTime())) return String(due);
+  const date = parseApiDate(due);
+  if (!date || !due) return 'No date';
   const hasTime = /T\d{2}:\d{2}/.test(due) || due.includes(' ');
   if (hasTime) {
     return date.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
@@ -234,9 +233,8 @@ export default function TasksScreen() {
   const dayTasks = useMemo(() => {
     if (dayPlan.data && dayPlan.data.length > 0) return dayPlan.data;
     return (allTasks.data ?? []).filter(t => {
-      if (!t.due_date) return false;
-      const d = new Date(t.due_date);
-      return !isNaN(d.getTime()) && toISODate(d) === selectedISO;
+      const d = parseApiDate(t.due_date);
+      return !!d && toISODate(d) === selectedISO;
     });
   }, [dayPlan.data, allTasks.data, selectedISO]);
 

@@ -7,7 +7,7 @@ import { Text } from '@/components/text';
 import { CardShadow, Palette } from '@/constants/design';
 import { useRemoteData } from '@/hooks/use-remote-data';
 import { categoryApi, taskApi } from '@/services/api';
-import { Category, extractCategories, normalizePriority, Task, TaskPriority } from '@/types';
+import { Category, extractCategories, normalizePriority, parseApiDate, Task, TaskPriority } from '@/types';
 
 const PRIORITIES: { key: TaskPriority; label: string; color: string }[] = [
   { key: 'low', label: 'Low', color: Palette.statusTodoText },
@@ -110,10 +110,8 @@ export function TaskForm({ mode, taskId, onSaved, onDeleted }: Props) {
         setDescription(t.description ?? '');
         setPriority(t.priority);
         setCategoryId(t.category_id != null ? String(t.category_id) : null);
-        if (t.due_date) {
-          const d = new Date(t.due_date);
-          if (!isNaN(d.getTime())) setDueDate(d);
-        }
+        const due = parseApiDate(t.due_date);
+        if (due) setDueDate(due);
       } catch (e: any) {
         setError(e?.message ?? 'Could not load task');
       } finally {
@@ -143,7 +141,7 @@ export function TaskForm({ mode, taskId, onSaved, onDeleted }: Props) {
       title: title.trim(),
       description: description.trim() || undefined,
       priority,
-      due_date: dueDate.toISOString(),
+      due_date: toISODateLocal(dueDate),
       category_id: categoryId,
     };
     try {

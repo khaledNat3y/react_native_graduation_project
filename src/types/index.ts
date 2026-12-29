@@ -81,6 +81,13 @@ export function normalizePriority(p: any): TaskPriority {
   return 'medium';
 }
 
+/** Parse an API date/datetime. Date-only strings (YYYY-MM-DD) are treated as local time. */
+export function parseApiDate(value?: string | null): Date | null {
+  if (!value) return null;
+  const d = new Date(value.length === 10 ? `${value}T00:00:00` : value);
+  return isNaN(d.getTime()) ? null : d;
+}
+
 /** Extract a list of tasks from any common response shape. */
 export function extractTasks(payload: any): Task[] {
   const list = Array.isArray(payload)

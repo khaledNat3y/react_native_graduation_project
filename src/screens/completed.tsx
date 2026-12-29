@@ -12,16 +12,15 @@ import { CardShadow, Palette } from '@/constants/design';
 import { useRemoteData } from '@/hooks/use-remote-data';
 import { categoryApi, taskApi } from '@/services/api';
 import { useAuth } from '@/services/auth';
-import { Category, extractCategories, extractTasks, Task } from '@/types';
+import { Category, extractCategories, extractTasks, parseApiDate, Task } from '@/types';
 
 const CATEGORY_COLORS = [Palette.chipPink, Palette.chipLavender, Palette.chipPeach, Palette.chipYellow];
 const CATEGORY_ICONS: IconName[] = ['briefcase', 'userOctagon', 'bookOrange', 'bookYellow'];
 
 function formatDoneDate(task: Task) {
   const raw = task.completed_at ?? task.due_date;
-  if (!raw) return '';
-  const d = new Date(raw);
-  if (isNaN(d.getTime())) return '';
+  const d = parseApiDate(raw);
+  if (!d) return '';
   return d.toLocaleDateString([], { day: 'numeric', month: 'short', year: 'numeric' });
 }
 
