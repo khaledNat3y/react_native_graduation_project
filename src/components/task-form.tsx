@@ -337,6 +337,11 @@ export function TaskForm({ mode, taskId, onSaved, onDeleted }: Props) {
               Task Group
             </Text>
             <ScrollView style={{ maxHeight: 320 }}>
+              {categories.error && (
+                <Text size={12} color={Palette.danger} style={{ paddingVertical: 8 }}>
+                  {categories.error}
+                </Text>
+              )}
               <Pressable style={styles.sheetRow} onPress={() => { setCategoryId(null); setCategoryModal(false); }}>
                 <Text size={15} color={Palette.textSecondary}>No category</Text>
                 {!categoryId && <Text size={15} color={Palette.primary} weight="semiBold">✓</Text>}
@@ -375,6 +380,11 @@ export function TaskForm({ mode, taskId, onSaved, onDeleted }: Props) {
               placeholderTextColor={Palette.textMuted}
               autoFocus
             />
+            {error && (
+              <Text size={12} color={Palette.danger} style={{ marginTop: 8 }}>
+                {error}
+              </Text>
+            )}
             <View style={{ flexDirection: 'row', gap: 10, marginTop: 16 }}>
               <Pressable style={[styles.miniBtn, { backgroundColor: Palette.primarySoft }]} onPress={() => setNewCategoryModal(false)}>
                 <Text weight="semiBold" size={15} color={Palette.primary}>Cancel</Text>

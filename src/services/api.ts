@@ -11,9 +11,14 @@ export class ApiError extends Error {
 }
 
 let authToken: string | null = null;
+let onUnauthorized: (() => void) | null = null;
 
 export function setAuthToken(token: string | null) {
   authToken = token;
+}
+
+export function setUnauthorizedHandler(fn: () => void) {
+  onUnauthorized = fn;
 }
 
 export function getAuthToken() {
@@ -53,6 +58,9 @@ async function request<T>(path: string, options: RequestOptions = {}): Promise<T
   }
 
   if (!res.ok) {
+    if (res.status === 401 && auth) {
+      onUnauthorized?.();
+    }
     const message =
       (data && (data.message ?? data.detail ?? data.error)) ??
       `Request failed (${res.status})`;

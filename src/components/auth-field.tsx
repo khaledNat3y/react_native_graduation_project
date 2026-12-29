@@ -59,7 +59,7 @@ export function AuthField({ label, icon, placeholder, secureTextEntry, left, top
 
 const styles = StyleSheet.create({
   input: {
-    backgroundColor: Palette.primaryLight,
+    backgroundColor: Palette.primary,
     flexDirection: 'row',
     alignItems: 'center',
     paddingHorizontal: 14,

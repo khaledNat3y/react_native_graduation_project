@@ -10,7 +10,7 @@ import { Text } from '@/components/text';
 import { CardShadow, Palette } from '@/constants/design';
 import { useRemoteData } from '@/hooks/use-remote-data';
 import { categoryApi, progressApi, taskApi } from '@/services/api';
-import { useAuth } from '@/services/auth';
+import { useAuth, useRequireAuth } from '@/services/auth';
 import { Category, extractCategories, extractProgress, extractTasks, Task } from '@/types';
 
 const CATEGORY_COLORS = [Palette.chipPink, Palette.chipLavender, Palette.chipPeach, Palette.chipYellow];
@@ -32,6 +32,7 @@ function taskCountForCategory(tasks: Task[], categoryId: string | number) {
 
 export default function HomeScreen() {
   const { user, logout } = useAuth();
+  const { ready } = useRequireAuth();
 
   const progress = useRemoteData(async () => extractProgress(await progressApi.get()));
   const categories = useRemoteData(async () => extractCategories(await categoryApi.list()));
@@ -50,6 +51,10 @@ export default function HomeScreen() {
   const cats: Category[] = categories.data ?? [];
   const percent = progress.data?.percent ?? 0;
   const displayName = user?.name && user.name !== 'USER' ? user.name : (user?.email ?? 'USER');
+
+  if (!ready) {
+    return <View style={styles.container} />;
+  }
 
   return (
     <View style={styles.container}>

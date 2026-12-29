@@ -6,8 +6,15 @@ import { Backdrop } from '@/components/backdrop';
 import { TaskForm } from '@/components/task-form';
 import { ScreenHeader } from '@/components/screen-header';
 import { Palette } from '@/constants/design';
+import { useRequireAuth } from '@/services/auth';
 
 export default function AddTaskScreen() {
+  const { ready } = useRequireAuth();
+
+  if (!ready) {
+    return <View style={styles.container} />;
+  }
+
   return (
     <View style={styles.container}>
       <Backdrop variant="app" />

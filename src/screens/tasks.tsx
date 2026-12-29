@@ -12,7 +12,7 @@ import { Text } from '@/components/text';
 import { CardShadow, Palette } from '@/constants/design';
 import { useRemoteData } from '@/hooks/use-remote-data';
 import { categoryApi, plannerApi, taskApi } from '@/services/api';
-import { useAuth } from '@/services/auth';
+import { useAuth, useRequireAuth } from '@/services/auth';
 import { Category, extractCategories, extractTasks, parseApiDate, Task, TaskPriority } from '@/types';
 
 const FILTERS = ['All', 'To do', 'In Progress', 'Completed'] as const;
@@ -181,6 +181,7 @@ function DeleteDialog({ visible, onCancel, onConfirm }: { visible: boolean; onCa
 
 export default function TasksScreen() {
   const { logout } = useAuth();
+  const { ready } = useRequireAuth();
   const params = useLocalSearchParams<{ category?: string }>();
   const categoryFilter = params.category ?? null;
 
@@ -279,6 +280,11 @@ export default function TasksScreen() {
   };
 
   const loading = allTasks.loading || dayPlan.loading || (filter === 'Completed' && completed.loading);
+  const remoteError = allTasks.error ?? dayPlan.error ?? completed.error;
+
+  if (!ready) {
+    return <View style={styles.container} />;
+  }
 
   return (
     <View style={styles.container}>
@@ -341,9 +347,9 @@ export default function TasksScreen() {
           </View>
         ) : (
           <ScrollView contentContainerStyle={styles.taskList} showsVerticalScrollIndicator={false}>
-            {actionError && (
+            {(actionError ?? remoteError) && (
               <Text size={13} color={Palette.danger} style={{ marginBottom: 8 }}>
-                {actionError}
+                {actionError ?? remoteError}
               </Text>
             )}
             {visible.map(task => (

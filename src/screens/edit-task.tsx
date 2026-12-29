@@ -7,15 +7,17 @@ import { Backdrop } from '@/components/backdrop';
 import { TaskForm } from '@/components/task-form';
 import { ScreenHeader } from '@/components/screen-header';
 import { Palette } from '@/constants/design';
+import { useRequireAuth } from '@/services/auth';
 
 export default function EditTaskScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
+  const { ready } = useRequireAuth();
 
   useEffect(() => {
     if (!id) router.back();
   }, [id]);
 
-  if (!id) return null;
+  if (!id || !ready) return null;
 
   return (
     <View style={styles.container}>

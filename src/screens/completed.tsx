@@ -11,7 +11,7 @@ import { Text } from '@/components/text';
 import { CardShadow, Palette } from '@/constants/design';
 import { useRemoteData } from '@/hooks/use-remote-data';
 import { categoryApi, taskApi } from '@/services/api';
-import { useAuth } from '@/services/auth';
+import { useAuth, useRequireAuth } from '@/services/auth';
 import { Category, extractCategories, extractTasks, parseApiDate, Task } from '@/types';
 
 const CATEGORY_COLORS = [Palette.chipPink, Palette.chipLavender, Palette.chipPeach, Palette.chipYellow];
@@ -26,6 +26,7 @@ function formatDoneDate(task: Task) {
 
 export default function CompletedScreen() {
   const { logout } = useAuth();
+  const { ready } = useRequireAuth();
   const [actionError, setActionError] = useState<string | null>(null);
 
   const completed = useRemoteData(async () => extractTasks(await taskApi.completed()));
@@ -59,6 +60,10 @@ export default function CompletedScreen() {
   );
 
   const tasks = completed.data ?? [];
+
+  if (!ready) {
+    return <View style={styles.container} />;
+  }
 
   return (
     <View style={styles.container}>

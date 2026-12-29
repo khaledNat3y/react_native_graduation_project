@@ -1,7 +1,8 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { router } from 'expo-router';
 import { createContext, ReactNode, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 
-import { authApi, setAuthToken } from '@/services/api';
+import { authApi, setAuthToken, setUnauthorizedHandler } from '@/services/api';
 import { asUser, User } from '@/types';
 
 const TOKEN_KEY = 'study_planner_token';
@@ -37,6 +38,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    setUnauthorizedHandler(() => {
+      setAuthToken(null);
+      setToken(null);
+      setUser(null);
+      AsyncStorage.multiRemove([TOKEN_KEY, USER_KEY]).catch(() => {});
+    });
     (async () => {
       try {
         const [savedToken, savedUser] = await Promise.all([
@@ -135,4 +142,15 @@ export function useAuth() {
   const ctx = useContext(AuthContext);
   if (!ctx) throw new Error('useAuth must be used inside AuthProvider');
   return ctx;
+}
+
+/** Redirects to /login when there is no authenticated session. Use in protected screens. */
+export function useRequireAuth() {
+  const { token, loading } = useAuth();
+  useEffect(() => {
+    if (!loading && !token) {
+      router.replace('/login');
+    }
+  }, [loading, token]);
+  return { ready: !loading && !!token };
 }
